@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astraeus - Premium Discord Bot</title>
+    <meta name="description" content="Astraeus is an all-in-one Discord bot built to give server owners total control over their community.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-icon">🔱</span>
+                    <span class="logo-text">Astraeus</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#about">About</a>
+                    <a href="#features">Features</a>
+                    <a href="#commands">Commands</a>
+                    <a href="#roadmap">Roadmap</a>
+                    <a href="https://discord.com/oauth2/authorize?client_id=1454948056201166989" class="btn-primary">Invite Now</a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#commands">Commands</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="https://discord.com/oauth2/authorize?client_id=1454948056201166989" class="btn-primary">Invite Now</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Astraeus</span>
+                </h1>
+                <p class="hero-subtitle">One Bot. Total Control.</p>
+                <p class="hero-description">
+                    An all-in-one Discord bot built to give server owners total control over their community.
+                    Scale from small servers to large, complex communities with ease.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://discord.com/oauth2/authorize?client_id=1454948056201166989" class="btn-large btn-primary">
+                        <span>Add to Discord</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#features" class="btn-large btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Astraeus</h2>
+                <p class="section-subtitle">Designed to replace the need for multiple bots</p>
+            </div>
+            <div class="about-content">
+                <p>
+                    Astraeus combines moderation, security, utilities, tools, fun features, and server management 
+                    into one powerful system. Whether you're managing a small community or a large complex server, 
+                    Astraeus scales with your needs.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Astraeus Is Built For</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Moderation & Security</h3>
+                    <p>Full server moderation and advanced security systems, including future anti-nuke protection</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚙️</div>
+                    <h3>Utilities & Tools</h3>
+                    <p>Comprehensive utilities, tools, and automation to streamline server management</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎮</div>
+                    <h3>Fun & Engagement</h3>
+                    <p>Interactive features and commands to keep your community engaged and entertained</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>Modern Commands</h3>
+                    <p>Global slash commands with hybrid support for both prefix and slash command systems</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Clean Embeds</h3>
+                    <p>Beautiful, responsive embeds and feedback for a professional server experience</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Instant Ready</h3>
+                    <p>All slash commands available immediately when added through the invite link</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commands Section -->
+    <section id="commands" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Current Commands</h2>
+                <p class="section-subtitle">Powerful commands at your fingertips</p>
+            </div>
+            <div class="commands-grid">
+                <div class="command-category">
+                    <h3>Prefix Commands <code>+</code></h3>
+                    <div class="command-list">
+                        <div class="command-item"><code>+ping</code></div>
+                        <div class="command-item"><code>+status</code> <span class="badge">Owner Only</span></div>
+                        <div class="command-item"><code>+mute</code></div>
+                        <div class="command-item"><code>+ban</code></div>
+                        <div class="command-item"><code>+kick</code></div>
+                        <div class="command-item"><code>+welc add</code></div>
+                        <div class="command-item"><code>+welc remove</code></div>
+                        <div class="command-item"><code>+welc test</code></div>
+                        <div class="command-item"><code>+afk</code></div>
+                        <div class="command-item"><code>+avatar</code></div>
+                        <div class="command-item"><code>+setprefix</code></div>
+                        <div class="command-item"><code>+steal</code></div>
+                        <div class="command-item"><code>+purge</code></div>
+                        <div class="command-item"><code>+imagelink</code></div>
+                        <div class="command-item"><code>+banner</code></div>
+                    </div>
+                </div>
+                <div class="command-category">
+                    <h3>Slash Commands <code>/</code></h3>
+                    <p class="command-note">All prefix commands are also available as slash commands, except <code>+ping</code></p>
+                    <div class="command-highlight">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                        <span>Global slash commands registered and ready to use</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Permissions Section -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="permissions-card">
+                <div class="permissions-icon">🔐</div>
+                <h2>Required Permissions</h2>
+                <p class="permissions-main">Astraeus requires <strong>Administrator</strong> permission to function properly.</p>
+                <div class="permissions-list">
+                    <div class="permission-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <span>Moderate users effectively</span>
+                    </div>
+                    <div class="permission-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <span>Manage server settings</span>
+                    </div>
+                    <div class="permission-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <span>Handle emojis and stickers</span>
+                    </div>
+                    <div class="permission-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <span>Provide security and anti-nuke features</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Development Roadmap</h2>
+                <p class="section-subtitle">Actively evolving with new features</p>
+            </div>
+            <div class="roadmap-grid">
+                <div class="roadmap-card roadmap-progress">
+                    <div class="roadmap-status">🚧 In Progress</div>
+                    <h3>Anti-Nuke Protection</h3>
+                    <ul>
+                        <li>Mass ban / kick detection</li>
+                        <li>Role & channel deletion protection</li>
+                        <li>Permission abuse prevention</li>
+                        <li>Automatic lockdown triggers</li>
+                    </ul>
+                    <div class="roadmap-extra">
+                        <p><strong>Core security optimizations</strong></p>
+                        <p>Stability and performance improvements</p>
+                    </div>
+                </div>
+                <div class="roadmap-card roadmap-soon">
+                    <div class="roadmap-status">🔜 Coming Soon</div>
+                    <h3>Enhanced Features</h3>
+                    <ul>
+                        <li>Advanced moderation logs</li>
+                        <li>Configurable auto-moderation</li>
+                        <li>Server protection presets</li>
+                        <li>Expanded utility commands</li>
+                        <li>More slash command enhancements</li>
+                        <li>Improved server configuration tools</li>
+                    </ul>
+                </div>
+                <div class="roadmap-card roadmap-future">
+                    <div class="roadmap-status">🌌 Future Plans</div>
+                    <h3>Long-term Vision</h3>
+                    <ul>
+                        <li>Full automation systems</li>
+                        <li>Custom server dashboards</li>
+                        <li>Role management utilities</li>
+                        <li>Fun & interaction commands</li>
+                        <li>Deep server analytics</li>
+                        <li>Modular feature toggles</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="roadmap-note">
+                <p>Astraeus is built with long-term scalability in mind. Features are continuously added and refined to ensure reliability, security, and ease of use.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Server?</h2>
+                <p>Join thousands of servers using Astraeus for complete control and management</p>
+                <a href="https://discord.com/oauth2/authorize?client_id=1454948056201166989" class="btn-large btn-primary">
+                    <span>Add Astraeus to Discord</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🔱</span>
+                        <span class="logo-text">Astraeus</span>
+                    </div>
+                    <p>One bot. Total control.</p>
+                </div>
+                <div class="footer-note">
+                    <p>&copy; 2026 Astraeus. Built for Discord communities worldwide.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
